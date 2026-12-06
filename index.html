@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>BH-ERP 360 Pro | Ben hjila</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="description" content="BH-ERP 360 Pro : système de gestion intégré de 20 modules pour entreprises et BTP au Maroc (chantiers, RH, CNSS, douane, flotte, facturation). Essai gratuit 7 jours — Android, Windows, Web.">
+<meta name="theme-color" content="#091326">
+<meta property="og:type" content="website"><meta property="og:site_name" content="BH-ERP 360 Pro">
+<meta property="og:title" content="BH-ERP 360 Pro | Gestion intégrée 20 modules — Ben hjila">
+<meta property="og:description" content="Chantiers, RH, CNSS, douane, flotte, facturation : une seule plateforme. Essai gratuit 7 jours.">
+<meta property="og:url" content="https://bh-erp-360.amirbenhjila.workers.dev/">
+<meta property="og:image" content="https://bh-erp-360.amirbenhjila.workers.dev/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="BH-ERP 360 Pro — Ben hjila">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://bh-erp-360.amirbenhjila.workers.dev/og.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BH-ERP 360 Pro", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, Windows, Web", "softwareVersion": "121", "inLanguage": ["fr", "en", "ar"], "author": {"@type": "Person", "name": "Ben hjila"}, "url": "https://bh-erp-360.amirbenhjila.workers.dev", "offers": {"@type": "Offer", "price": "1000", "priceCurrency": "MAD", "description": "Abonnement PRO 1 mois — essai gratuit 7 jours"}}</script>
+
 <style>
 :root{--bg:#091326;--card:#101e3b;--card2:#15264a;--pri:#1d63ff;--pri2:#3b7bff;--gold:#eab308;--goldS:rgba(234,179,8,.14);--txt:#fff;--mut:#94a3b8;--bd:rgba(255,255,255,.1);--ok:#22c55e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
@@ -84,6 +97,17 @@ footer strong{color:var(--gold)}
 .abmaroc p{color:#fde68a}
 .ablinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .ltr{direction:ltr;unicode-bidi:isolate}
+
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+.subnav{max-width:1100px;margin:0 auto;padding:10px 16px 0;display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.subnav::-webkit-scrollbar{display:none}
+.subnav a{flex:0 0 auto;color:#cbd5e1;text-decoration:none;font-size:13px;font-weight:700;padding:8px 14px;border:1px solid var(--bd);border-radius:999px;background:rgba(255,255,255,.04);touch-action:manipulation}
+.subnav a:hover{border-color:rgba(234,179,8,.5);color:var(--gold)}
+.bn{white-space:nowrap}.brand{min-width:0}@media (max-width:420px){header{padding:10px 10px}.logo{width:34px;height:34px;font-size:15px}.nav{gap:6px}.brand{gap:7px}.bn{font-size:14px}.pro{font-size:9px;padding:2px 5px;margin-inline-start:4px}.au{font-size:11px}.nav-r{gap:5px}.aboutlink{font-size:12px;padding:6px 8px}.lang{padding:3px;gap:2px}.lang button{padding:6px 7px;min-width:32px;font-size:12px}}
+.dl-more{margin-top:16px;text-align:center}
+.totop{position:fixed;inset-inline-end:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:1px solid rgba(234,179,8,.5);background:rgba(16,30,59,.95);color:var(--gold);font-size:20px;font-weight:800;cursor:pointer;z-index:90;box-shadow:0 6px 18px rgba(0,0,0,.4);touch-action:manipulation}
+.totop[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -96,6 +120,7 @@ footer strong{color:var(--gold)}
     <button type="button" data-lang="ar">AR</button>
   </div></div>
 </div></header>
+<nav class="subnav" aria-label="Sections"><a href="#downloads" data-i="nDl"></a><a href="#mods" data-i="nMod"></a><a href="#pricing" data-i="nPr"></a><a href="#subscription" data-i="nSub"></a><a href="#faq" data-i="nFaq"></a></nav>
 
 <main class="wrap">
   <section>
@@ -124,6 +149,7 @@ footer strong{color:var(--gold)}
       <div class="card"><span class="badge">CLOUD • WEB APP</span><h3 data-i="webT"></h3><p data-i="webD"></p>
         <a class="cb" href="https://mp-system-bh.pages.dev" target="_blank" rel="noopener" data-i="webB"></a></div>
     </div>
+  <p class="dl-more"><a class="btn b2" href="https://github.com/amirbenhjila-spec/bh-erp-downloads/releases" target="_blank" rel="noopener noreferrer" data-i="allVer"></a></p>
   </section>
 
   <section class="sec">
@@ -175,7 +201,7 @@ footer strong{color:var(--gold)}
     <div class="abbox"><h3 data-i="supT"></h3>
       <p><b data-i="supM"></b><br><span class="ltr">mpsystembhpro@gmail.com</span></p>
       <p style="margin-top:8px"><b data-i="supP"></b><br><span class="ltr">+212 6 17 17 82 1</span></p>
-      <div class="ablinks"><a class="btn b2" href="mailto:mpsystembhpro@gmail.com" data-i="supW1"></a><a class="btn b2" href="tel:+21261717821" data-i="supW2"></a><a class="btn b1" href="https://wa.me/21261717821" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div class="ablinks"><a class="btn b2" href="mailto:mpsystembhpro@gmail.com" data-i="supW1"></a><a class="btn b2" href="tel:+21261717821" data-i="supW2"></a><a class="btn b1" id="waLink" href="https://wa.me/21261717821" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
       <p style="margin-top:10px" data-i="supN"></p></div>
   </section>
 
@@ -201,6 +227,7 @@ footer strong{color:var(--gold)}
     </div>
   </div>
 </div>
+<button type="button" class="totop" id="toTop" aria-label="Top" hidden>↑</button>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -291,7 +318,7 @@ var MODS=[
 ["Logistique","Logistics","اللوجستيك",0],["Caisse & Banque","Cash & Bank","الصندوق والبنك",0],
 ["Matériel","Equipment","المعدات",0],["Pointage","Attendance","الحضور",0],
 ["Rapports","Reports","التقارير",0],["Paramètres & Sauvegarde","Settings & Backup","الإعدادات والنسخ الاحتياطي",0]];
-Object.assign(T.fr,{aboutNav:"À propos",abT:"À propos de l’application",abS:"Toutes les informations de l’application BH-ERP 360 Pro.",
+Object.assign(T.fr,{nDl:"Télécharger",nMod:"Modules",nPr:"Tarifs",nSub:"Activation",nFaq:"FAQ",allVer:"Toutes les versions (GitHub)",waMsg:"Bonjour, je souhaite des informations sur BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | Gestion intégrée 20 modules — Ben hjila",metaD:"BH-ERP 360 Pro : système de gestion intégré de 20 modules pour entreprises et BTP au Maroc (chantiers, RH, CNSS, douane, flotte, facturation). Essai gratuit 7 jours — Android, Windows, Web.",aboutNav:"À propos",abT:"À propos de l’application",abS:"Toutes les informations de l’application BH-ERP 360 Pro.",
 abDesc:"Système de Gestion Intégré (20 Modules) — Entreprise, RH, Douane, Logistique & Finance",abUpd:"Mise à jour 121",
 abMa:"Les modules Contrat, CNSS et Douane sont spécifiques à la législation du Royaume du Maroc.",
 g1T:"🏗️ Parc, engins et chantiers",g1a:"Flotte & engins, compteurs, maintenance et alertes",g1b:"Carburant, citerne d’eau, béton, terrassement et déchets",g1c:"Location de matériel et Location Maisons (logements des ouvriers)",g1d:"Projets et chantiers, caisse de chantier",
@@ -302,7 +329,7 @@ secT:"🛡️ Protection de vos données",secLead:"La sécurité des information
 se1:"Vérification du compte par un code envoyé par e-mail.",se2:"Données cloud isolées par compte : chaque abonné accède uniquement à ses propres informations.",se3:"Codes d’activation et gestion Pro réservés au propriétaire, contrôlés côté serveur.",se4:"Contrôle et nettoyage des fichiers importés et des sauvegardes.",se5:"Protections contre l’injection de code dans les pages et les exports.",
 seTip:"💡 Conseil : faites une sauvegarde JSON régulière et ne partagez jamais votre code d’activation.",
 supT:"🛟 Support officiel et contact",supM:"E-mail officiel",supP:"Téléphone / WhatsApp",supW1:"✉️ Écrire",supW2:"📞 Appeler",supN:"Ces coordonnées n’apparaissent jamais sur les contrats de travail ni sur les documents CNSS."});
-Object.assign(T.en,{aboutNav:"About",abT:"About the application",abS:"All the information about the BH-ERP 360 Pro application.",
+Object.assign(T.en,{nDl:"Download",nMod:"Modules",nPr:"Pricing",nSub:"Activation",nFaq:"FAQ",allVer:"All versions (GitHub)",waMsg:"Hello, I would like information about BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | Integrated 20-module management — Ben hjila",metaD:"BH-ERP 360 Pro: integrated 20-module management system for businesses and construction in Morocco (worksites, HR, CNSS, customs, fleet, invoicing). 7-day free trial — Android, Windows, Web.",aboutNav:"About",abT:"About the application",abS:"All the information about the BH-ERP 360 Pro application.",
 abDesc:"Global Enterprise Management System (20 Modules) — Business, HR, Customs, Logistics & Finance",abUpd:"Update 121",
 abMa:"The Contrat, CNSS and Douane modules are specific to Moroccan law (Kingdom of Morocco).",
 g1T:"🏗️ Fleet, equipment and worksites",g1a:"Fleet & equipment, meters, maintenance and alerts",g1b:"Fuel, water tank, concrete, earthworks and waste",g1c:"Equipment rental and House rental (workers’ housing)",g1d:"Projects and worksites, site cash box",
@@ -313,7 +340,7 @@ secT:"🛡️ Your data protection",secLead:"The security of subscribers’ info
 se1:"Account verification with a code sent by e-mail.",se2:"Cloud data isolated per account: each subscriber can only access their own information.",se3:"Activation codes and Pro management reserved for the owner, enforced on the server.",se4:"Checks and cleaning of imported files and backups.",se5:"Protections against code injection in pages and exports.",
 seTip:"💡 Tip: make a regular JSON backup and never share your activation code.",
 supT:"🛟 Official support and contact",supM:"Official e-mail",supP:"Phone / WhatsApp",supW1:"✉️ E-mail",supW2:"📞 Call",supN:"These details never appear on employment contracts or CNSS documents."});
-Object.assign(T.ar,{aboutNav:"حول",abT:"حول التطبيق",abS:"جميع المعلومات حول تطبيق BH-ERP 360 Pro.",
+Object.assign(T.ar,{nDl:"التحميل",nMod:"الوحدات",nPr:"الأسعار",nSub:"التفعيل",nFaq:"أسئلة شائعة",allVer:"كل الإصدارات (GitHub)",waMsg:"السلام عليكم، أرغب في معلومات حول BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | نظام إدارة متكامل من 20 وحدة — Ben hjila",metaD:"BH-ERP 360 Pro: نظام إدارة متكامل من 20 وحدة للمقاولات والشركات في المغرب (الأوراش، الموارد البشرية، CNSS، الجمارك، الأسطول، الفواتير). تجربة مجانية 7 أيام — أندرويد وويندوز وويب.",aboutNav:"حول",abT:"حول التطبيق",abS:"جميع المعلومات حول تطبيق BH-ERP 360 Pro.",
 abDesc:"نظام إدارة المؤسسات المتكامل (20 موديولاً) — الشركات، الموارد البشرية، الجمارك، اللوجستيك والمالية",abUpd:"تحديث 121",
 abMa:"وحدات العقود وCNSS والجمارك خاصة بالقوانين المغربية (المملكة المغربية).",
 g1T:"🏗️ الأسطول والآليات والأوراش",g1a:"الأسطول والآليات والعدّادات والصيانة والتنبيهات",g1b:"الوقود وخزان الماء والخرسانة والأشغال الترابية والنفايات",g1c:"كراء المعدات وكراء المساكن (سكن العمال)",g1d:"المشاريع والأوراش وصندوق الورش",
@@ -337,6 +364,10 @@ function render(l){
   $("#mods").innerHTML=MODS.map(function(m,i){
     return '<div class="mod'+(m[3]?' lk':'')+'"><span><i>'+String(i+1).padStart(2,"0")+'</i>'+m[LI[cur]]+'</span>'+(m[3]?'<span class="tp">PRO</span>':'')+'</div>';
   }).join("");
+  document.title=d.metaT;
+  [["meta[name=description]",d.metaD],["meta[property='og:description']",d.metaD],["meta[property='og:title']",d.metaT]].forEach(function(p){var m=document.querySelector(p[0]);if(m)m.setAttribute("content",p[1])});
+  var wa=$("#waLink");if(wa)wa.href="https://wa.me/21261717821?text="+encodeURIComponent(d.waMsg);
+  document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-lang")===cur?"true":"false")});
   try{localStorage.setItem("bh-lang",cur)}catch(e){}
 }
 
@@ -355,7 +386,7 @@ function copyEmail(){
 function openModal(k){
   $("#mB").textContent=T[cur][k+"M"];
   $("#mT").textContent=T[cur][k+"T"];
-  $("#modal").classList.add("open");
+  $("#modal").classList.add("open");try{$("#mClose").focus()}catch(e){}
 }
 function closeModal(){$("#modal").classList.remove("open")}
 
@@ -372,7 +403,11 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener
   try{el.scrollIntoView({behavior:"smooth",block:"start"})}catch(x){el.scrollIntoView()}
   try{history.replaceState(null,"","#"+id)}catch(x){}
 })});
-var saved="fr";try{saved=localStorage.getItem("bh-lang")||"fr"}catch(e){}
+var tt=$("#toTop");
+if(tt){window.addEventListener("scroll",function(){tt.hidden=(window.pageYOffset||document.documentElement.scrollTop)<600},{passive:true});
+tt.addEventListener("click",function(){try{window.scrollTo({top:0,behavior:"smooth"})}catch(x){window.scrollTo(0,0)}})}
+var saved=null;try{saved=localStorage.getItem("bh-lang")}catch(e){}
+if(!saved){var nl=String((navigator.languages&&navigator.languages[0])||navigator.language||"fr").toLowerCase();saved=nl.indexOf("ar")===0?"ar":nl.indexOf("en")===0?"en":"fr"}
 render(saved);
 })();
 </script>
