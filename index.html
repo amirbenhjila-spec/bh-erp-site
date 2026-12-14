@@ -411,5 +411,57 @@ if(!saved){var nl=String((navigator.languages&&navigator.languages[0])||navigato
 render(saved);
 })();
 </script>
+<style>
+:root{--bg:#f4f9f7;--card:#fff;--card2:#ecfdf5;--pri:#047857;--pri2:#059669;--gold:#047857;--goldS:rgba(16,185,129,.1);--txt:#0b3b2e;--mut:#4b675d;--bd:rgba(4,120,87,.18);color-scheme:light}
+body{background:var(--bg)}
+header,body::before{background:rgba(255,255,255,.95)}
+h1,.st,.card h3,.abbox h3,.mbox h3{font-family:Georgia,"Times New Roman",Tajawal,serif}
+.card,.abbox,.stat,.mod,.steps li,details,.mbox{background:#fff;box-shadow:0 10px 28px rgba(4,108,78,.09)}
+.card:hover{background:var(--card2);border-color:#10b981}
+.sub,.abmaroc{background:linear-gradient(135deg,#ecfdf5,#fff);border-color:#10b981}
+.logo,.b1,.lang button.on,.sec .stat:first-child{background:linear-gradient(160deg,#10b981,#046c4e);color:#fff}
+.b1{box-shadow:0 8px 20px rgba(4,108,78,.25)}
+.b2{color:var(--gold);border-color:#10b981}.b2:hover{background:rgba(16,185,129,.2)}
+.cb{color:var(--pri);background:var(--goldS);border-color:var(--bd)}.cb:hover{color:#fff}
+.pill,.subnav a,.feat,.mbox p,.abmaroc p{color:var(--txt)}
+.subnav a,.mail,.totop,.lang{background:#fff}
+.badge{background:var(--goldS);color:var(--pri)}
+.pro,.tp,.steps li::before{color:#fff}
+</style>
+
+<script>
+(function(){
+var T={
+fr:["Assistant BH","Un assistant intégré à l’application, local et gratuit, pour vous guider dans votre gestion."],
+en:["BH Assistant","A built-in assistant, local and free, to guide you through your daily management."],
+ar:["المساعد الذكي","مساعد مدمج داخل التطبيق، محلي ومجاني، يرشدك في تسيير أعمالك."]};
+var at=document.getElementById("downloads");if(!at)return;
+var s=document.createElement("section");s.className="sec";s.id="assistant";
+s.innerHTML='<h2 class="st"></h2><div class="abbox abmaroc"><p></p></div>';
+at.parentNode.insertBefore(s,at);
+function r(){var d=T[document.documentElement.lang]||T.fr;s.querySelector("h2").textContent="✨ "+d[0];s.querySelector("p").textContent=d[1]}
+new MutationObserver(r).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});r();
+})();
+</script>
+<script>var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#046c4e';</script>
+<script>
+(function(){
+var N={
+fr:["Nouveautés — Mise à jour 172","Assistant BH plus complet : livraisons, factures, clients, fournisseurs, stock et plus","Rapport complet, bilan du mois et alertes","Les sections CNSS, Douane et Contrat ne sont jamais lues par l’assistant","Tickets : 4 ou 6 par page A4","Nouveau design du journal de caisse PDF"],
+en:["What’s new — Update 172","More complete BH Assistant: deliveries, invoices, customers, suppliers, stock and more","Full report, monthly summary and alerts","The assistant never reads the CNSS, Douane and Contrat sections","Tickets: 4 or 6 per A4 page","New design for the cash journal PDF"],
+ar:["الجديد — التحديث 172","مساعد BH أشمل: التسليمات والفواتير والعملاء والموردون والمخزون وغيرها","تقرير شامل وحصيلة الشهر والتنبيهات","أقسام الضمان الاجتماعي والجمارك والعقود لا يقرؤها المساعد أبداً","التذاكر: 4 أو 6 في صفحة A4","تصميم جديد ليومية الصندوق PDF"]};
+var at=document.getElementById("downloads");if(!at)return;
+var s=document.createElement("section");s.className="sec";s.id="news";
+s.innerHTML='<h2 class="st"></h2><div class="abbox"><ul class="ablist"></ul></div>';
+at.parentNode.insertBefore(s,at);
+function r(){
+var d=N[document.documentElement.lang]||N.fr;
+s.querySelector("h2").textContent=d[0];
+s.querySelector("ul").innerHTML=d.slice(1).map(function(x){return "<li>"+x+"</li>"}).join("");
+document.querySelectorAll('[data-i="badge"],[data-i="abUpd"],#downloads .badge').forEach(function(e){e.textContent=e.textContent.replace("121","172")});
+}
+new MutationObserver(r).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});r();
+})();
+</script>
 </body>
 </html>
