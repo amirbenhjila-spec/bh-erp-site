@@ -7,7 +7,7 @@
 <title>BH-ERP 360 Pro | Ben hjila</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="description" content="BH-ERP 360 Pro : système de gestion intégré de 22 modules pour entreprises et BTP au Maroc (chantiers, RH, CNSS, douane, flotte, facturation). Essai gratuit 7 jours — Android, Windows, Web.">
-<meta name="theme-color" content="#091326">
+<meta name="theme-color" content="#2f6ef6">
 <meta property="og:type" content="website"><meta property="og:site_name" content="BH-ERP 360 Pro">
 <meta property="og:title" content="BH-ERP 360 Pro | Gestion intégrée 22 modules — Ben hjila">
 <meta property="og:description" content="Chantiers, RH, CNSS, douane, flotte, facturation : une seule plateforme. Essai gratuit 7 jours.">
@@ -109,6 +109,69 @@ footer strong{color:var(--gold)}
 .totop{position:fixed;inset-inline-end:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:1px solid rgba(234,179,8,.5);background:rgba(16,30,59,.95);color:var(--gold);font-size:20px;font-weight:800;cursor:pointer;z-index:90;box-shadow:0 6px 18px rgba(0,0,0,.4);touch-action:manipulation}
 .totop[hidden]{display:none}
 </style>
+<style id="bh-cards">
+#about .st,#guide .st,#subscription .st{text-align:center;color:#fff!important;background:linear-gradient(100deg,#2f6df6,#7c4dff 72%,#d6457f);border-radius:18px;padding:14px}
+#about .card,#guide .card,#subscription .card,#about .abbox,#guide .abbox,#subscription .abbox,#about .sub,#guide .sub,#subscription .sub,#guide .steps li{background:#fff!important;color:#1e2a5a!important;border:1px solid #dcd3fb!important;border-top:5px solid #7c4dff!important;border-radius:18px!important;box-shadow:0 6px 16px rgba(124,77,255,.10)!important}
+#about .card *,#guide .card *,#subscription .card *,#about .abbox h3,#guide .abbox h3,#subscription .abbox h3,#about .abbox p,#guide .abbox p,#subscription .abbox p,#about .abbox li,#guide .abbox li,#subscription .abbox li,#subscription .sub li,#subscription .sub .mail{color:#1e2a5a!important}
+#subscription .sub .btn{color:#2563eb!important;background:transparent!important;border:1.5px solid #2563eb!important;box-shadow:none!important}
+#guide .steps li{margin-bottom:12px}
+html:root body #subscription .sub{background:#fff!important;border:1px solid #dcd3fb!important;border-top:5px solid #7c4dff!important}
+</style>
+<style>
+:root{--bg:#f4f9f7;--card:#fff;--card2:#ecfdf5;--pri:#047857;--pri2:#059669;--gold:#047857;--goldS:rgba(16,185,129,.1);--txt:#0b3b2e;--mut:#4b675d;--bd:rgba(4,120,87,.18);color-scheme:light}
+body{background:var(--bg)}
+header,body::before{background:rgba(255,255,255,.95)}
+h1,.st,.card h3,.abbox h3,.mbox h3{font-family:Georgia,"Times New Roman",Tajawal,serif}
+.card,.abbox,.stat,.mod,.steps li,details,.mbox{background:#fff;box-shadow:0 10px 28px rgba(4,108,78,.09)}
+.card:hover{background:var(--card2);border-color:#10b981}
+.sub,.abmaroc{background:linear-gradient(135deg,#ecfdf5,#fff);border-color:#10b981}
+.logo,.b1,.lang button.on,.sec .stat:first-child{background:linear-gradient(160deg,#10b981,#046c4e);color:#fff}
+.b1{box-shadow:0 8px 20px rgba(4,108,78,.25)}
+.b2{color:var(--gold);border-color:#10b981}.b2:hover{background:rgba(16,185,129,.2)}
+.cb{color:var(--pri);background:var(--goldS);border-color:var(--bd)}.cb:hover{color:#fff}
+.pill,.subnav a,.feat,.mbox p,.abmaroc p{color:var(--txt)}
+.subnav a,.mail,.totop,.lang{background:#fff}
+.badge{background:var(--goldS);color:var(--pri)}
+.pro,.tp,.steps li::before{color:#fff}
+[lang=ar] #pricing .card :is(h3,p){direction:ltr;unicode-bidi:isolate;text-align:right}
+/* subscription: gold */
+#subscription .sub{background:linear-gradient(135deg,#fef3c7,#fffbeb)!important;border-color:#d4a017!important}
+#subscription .btn,a.btn[href="#subscription"]{background:linear-gradient(135deg,#f5d060,#d4a017)!important;color:#3d2c00!important;border:1px solid #b8860b!important}
+</style>
+
+<style>/* app look */
+html:root{--bg:#f8fafc;--pri:#047857;--pri2:#10b981;--gold:#047857;--goldS:#d1fae5;--txt:#0f172a;--bd:#e2e8f0}
+body header{background:radial-gradient(circle at 50% 0%,#10b981 0%,#078a60 55%,#046c4e 100%);border-radius:0 0 22px 22px}
+header .nav>a,header nav a,header .logo+*{color:#fff}
+header .logo{background:#fff;color:#046c4e}
+.card,.abbox,.stat,.mod,.steps li,details{border-radius:18px;border:1px solid var(--bd);box-shadow:0 8px 22px rgba(15,23,42,.07)}
+.mod{border-top:4px solid #10b981}
+.btn{border-radius:14px}
+</style>
+<style>[lang] .sec{scroll-margin-top:90px}</style>
+<style>/* ألوان صفحة الدخول BH-ERP 360 */
+html:root{--bg:#f7f5ff;--card:#fff;--card2:#f1edff;--pri:#3563f0;--pri2:#7c4dff;--gold:#1d4ed8;--goldS:#ece8ff;--txt:#1e2a5a;--mut:#4a5f9e;--bd:#dcd3fb;--ok:#2dd4bf}
+body header{background:linear-gradient(100deg,#2f6ef6 0%,#7c4dff 72%,#d6457f 100%)}
+body::before{background:#2f6ef6}
+footer{background:linear-gradient(100deg,#2f6ef6,#7c4dff 72%,#d6457f);color:#fff}
+footer strong{color:#fff}
+header .logo{background:#fff;color:#c2500f;border-radius:50%}
+header .au{color:#fff}
+header .pro{background:#fff;color:#c2500f}
+.lang button.on,.b1,.sec .stat:first-child,.cb:hover{background:linear-gradient(100deg,#2f6ef6,#7c4dff);color:#fff;border-color:transparent}
+.sec .stat:first-child :is(b,small){color:#fff}
+.b1{box-shadow:0 8px 20px rgba(124,77,255,.3)}
+.b2{border-color:#7c4dff}.b2:hover{background:#ded6ff}
+.btn,.cb{border-radius:999px}
+.card,.abbox,.stat,.mod,.steps li,details,.mbox{box-shadow:0 10px 28px rgba(124,77,255,.1)}
+.card:hover{border-color:#7c4dff}
+.mod{border-top-color:#7c4dff}.mod.lk{border-color:#dcd3fb;border-top-color:#ec641f}
+.sub,.abmaroc{background:linear-gradient(135deg,#ece8ff,#fff);border-color:#7c4dff}
+.mbox{border-color:#7c4dff}.subnav a:hover{border-color:#7c4dff}
+.totop{border-color:#7c4dff}
+#subscription .sub{background:linear-gradient(135deg,#fff1e8,#fff)!important;border-color:#ec641f!important}
+#subscription .btn,a.btn[href="#subscription"]{background:#c9510f!important;color:#fff!important;border-color:#c9510f!important}
+</style>
 </head>
 <body>
 <header><div class="nav">
@@ -157,7 +220,7 @@ footer strong{color:var(--gold)}
     <div class="mods" id="mods"></div>
   </section>
 
-  <section class="sec">
+  <section id="guide" class="sec">
     <h2 class="st" data-i="howT"></h2><p class="ss" data-i="howS"></p>
     <ol class="steps"><li data-i="h1s"></li><li data-i="h2s"></li><li data-i="h3s"></li><li data-i="h4s"></li></ol>
   </section>
@@ -190,9 +253,9 @@ footer strong{color:var(--gold)}
     <div class="abbox"><h3>BH-ERP 360 <span class="pro">PRO</span> <span class="au">Ben hjila</span></h3><p data-i="abDesc"></p><p><b data-i="abUpd"></b></p></div>
     <div class="abbox abmaroc"><p data-i="abMa"></p></div>
     <div class="grid">
-      <div class="card"><h3 data-i="g1T"></h3><ul class="ablist"><li data-i="g1a"></li><li data-i="g1b"></li><li data-i="g1c"></li><li data-i="g1d"></li></ul></div>
-      <div class="card"><h3 data-i="g2T"></h3><ul class="ablist"><li data-i="g2a"></li><li data-i="g2b"></li><li data-i="g2c"></li></ul></div>
       <div class="card"><h3 data-i="g3T"></h3><ul class="ablist"><li data-i="g3a"></li><li data-i="g3b"></li><li data-i="g3c"></li></ul></div>
+      <div class="card"><h3 data-i="g2T"></h3><ul class="ablist"><li data-i="g2a"></li><li data-i="g2b"></li><li data-i="g2c"></li></ul></div>
+      <div class="card"><h3 data-i="g1T"></h3><ul class="ablist"><li data-i="g1a"></li><li data-i="g1b"></li><li data-i="g1c"></li><li data-i="g1d"></li></ul></div>
       <div class="card"><h3 data-i="g4T"></h3><ul class="ablist"><li data-i="g4a"></li><li data-i="g4b"></li><li data-i="g4c"></li><li data-i="g4d"></li></ul></div>
     </div>
     <div class="abbox" style="margin-top:16px"><h3 data-i="secT"></h3><p data-i="secLead"></p>
@@ -308,26 +371,26 @@ prT:"أسعار PRO",prS:"كلما طالت مدة الاشتراك زاد ال�
 foot:"© 2026 <strong>BH-ERP 360 Pro</strong> — تطوير <strong>Ben hjila</strong> | الدعم: "+EMAIL}
 };
 var MODS=[
-["Livraisons", "Deliveries", "التسليمات", 0],
-["Déchets", "Waste", "النفايات", 0],
-["Citerne d’eau", "Water tank", "صهريج الماء", 0],
-["Terrassement", "Earthworks", "أشغال الحفر", 0],
-["Location matériel", "Equipment rental", "كراء المعدات", 0],
-["Location Maisons", "Housing rental", "كراء المنازل", 0],
-["Stock libre", "Free stock", "المخزون الحر", 0],
-["Stock", "Inventory", "المخزون", 0],
-["Produits", "Products", "المنتجات", 0],
 ["Facturation", "Invoicing", "الفواتير", 0],
+["RH", "HR", "الموارد البشرية", 0],
+["Douane", "Customs", "الجمارك", 1],
 ["Clients", "Customers", "الزبناء", 0],
 ["Fournisseurs", "Suppliers", "الموردون", 0],
-["Douane", "Customs", "الجمارك", 1],
-["RH", "HR", "الموارد البشرية", 0],
-["EPI", "PPE", "معدات الوقاية", 0],
-["Avancement", "Progress", "تقدم الأشغال", 0],
-["Charpente", "Framework", "الهياكل", 0],
 ["Caisse", "Cash", "الصندوق", 0],
-["Gasoil", "Diesel", "الوقود", 0],
+["Avancement", "Progress", "تقدم الأشغال", 0],
+["Produits", "Products", "المنتجات", 0],
+["Stock", "Inventory", "المخزون", 0],
+["Stock libre", "Free stock", "المخزون الحر", 0],
+["Charpente", "Framework", "الهياكل", 0],
+["EPI", "PPE", "معدات الوقاية", 0],
+["Livraisons", "Deliveries", "التسليمات", 0],
+["Location matériel", "Equipment rental", "كراء المعدات", 0],
+["Location Maisons", "Housing rental", "كراء المنازل", 0],
+["Terrassement", "Earthworks", "أشغال الحفر", 0],
 ["Béton", "Concrete", "الخرسانة", 0],
+["Gasoil", "Diesel", "الوقود", 0],
+["Citerne d’eau", "Water tank", "صهريج الماء", 0],
+["Déchets", "Waste", "النفايات", 0],
 ["Dossiers", "Folders", "الملفات", 0],
 ["Journaux", "Journals", "السجلات", 0]];
 Object.assign(T.fr,{nDl:"Télécharger",nMod:"Modules",nPr:"Tarifs",nSub:"Activation",nFaq:"FAQ",allVer:"Toutes les versions (GitHub)",waMsg:"Bonjour, je souhaite des informations sur BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | Gestion intégrée 22 modules — Ben hjila",metaD:"BH-ERP 360 Pro : système de gestion intégré de 22 modules pour entreprises et BTP au Maroc (chantiers, RH, CNSS, douane, flotte, facturation). Essai gratuit 7 jours — Android, Windows, Web.",aboutNav:"À propos",abT:"À propos de l’application",abS:"Toutes les informations de l’application BH-ERP 360 Pro.",
@@ -423,39 +486,6 @@ if(!saved){var nl=String((navigator.languages&&navigator.languages[0])||navigato
 render(saved);
 })();
 </script>
-<style>
-:root{--bg:#f4f9f7;--card:#fff;--card2:#ecfdf5;--pri:#047857;--pri2:#059669;--gold:#047857;--goldS:rgba(16,185,129,.1);--txt:#0b3b2e;--mut:#4b675d;--bd:rgba(4,120,87,.18);color-scheme:light}
-body{background:var(--bg)}
-header,body::before{background:rgba(255,255,255,.95)}
-h1,.st,.card h3,.abbox h3,.mbox h3{font-family:Georgia,"Times New Roman",Tajawal,serif}
-.card,.abbox,.stat,.mod,.steps li,details,.mbox{background:#fff;box-shadow:0 10px 28px rgba(4,108,78,.09)}
-.card:hover{background:var(--card2);border-color:#10b981}
-.sub,.abmaroc{background:linear-gradient(135deg,#ecfdf5,#fff);border-color:#10b981}
-.logo,.b1,.lang button.on,.sec .stat:first-child{background:linear-gradient(160deg,#10b981,#046c4e);color:#fff}
-.b1{box-shadow:0 8px 20px rgba(4,108,78,.25)}
-.b2{color:var(--gold);border-color:#10b981}.b2:hover{background:rgba(16,185,129,.2)}
-.cb{color:var(--pri);background:var(--goldS);border-color:var(--bd)}.cb:hover{color:#fff}
-.pill,.subnav a,.feat,.mbox p,.abmaroc p{color:var(--txt)}
-.subnav a,.mail,.totop,.lang{background:#fff}
-.badge{background:var(--goldS);color:var(--pri)}
-.pro,.tp,.steps li::before{color:#fff}
-[lang=ar] #pricing .card :is(h3,p){direction:ltr;unicode-bidi:isolate;text-align:right}
-/* subscription: gold */
-#subscription .sub{background:linear-gradient(135deg,#fef3c7,#fffbeb)!important;border-color:#d4a017!important}
-#subscription .btn,a.btn[href="#subscription"]{background:linear-gradient(135deg,#f5d060,#d4a017)!important;color:#3d2c00!important;border:1px solid #b8860b!important}
-</style>
-
-<script>var m=document.querySelector('meta[name=theme-color]');if(m)m.content='#046c4e';</script>
-<style>/* app look */
-html:root{--bg:#f8fafc;--pri:#047857;--pri2:#10b981;--gold:#047857;--goldS:#d1fae5;--txt:#0f172a;--bd:#e2e8f0}
-body header{background:radial-gradient(circle at 50% 0%,#10b981 0%,#078a60 55%,#046c4e 100%);border-radius:0 0 22px 22px}
-header .nav>a,header nav a,header .logo+*{color:#fff}
-header .logo{background:#fff;color:#046c4e}
-.card,.abbox,.stat,.mod,.steps li,details{border-radius:18px;border:1px solid var(--bd);box-shadow:0 8px 22px rgba(15,23,42,.07)}
-.mod{border-top:4px solid #10b981}
-.btn{border-radius:14px}
-</style>
-<style>[lang] .sec{scroll-margin-top:90px}</style>
 <script>
 (function(){
 var N={fr:["Nouveautés — Mise à jour 318","RH Pro : pointage et documents rapides du salarié","Stock libre et Bon de livraison libre","Bon de retour client et fournisseur","Location matériel : suivi, actions et journal","Tickets Pelle et Camions, 4 ou 6 par page","Pointage : cartes par ouvrier en PDF","Saisie assistée par Gemini ou Groq"],
@@ -469,29 +499,5 @@ function r(){var d=N[document.documentElement.lang]||N.fr;s.querySelector("h2").
 new MutationObserver(r).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});r();
 })();
 </script>
-<style>/* ألوان صفحة الدخول BH-ERP 360 */
-html:root{--bg:#f7f5ff;--card:#fff;--card2:#f1edff;--pri:#3563f0;--pri2:#7c4dff;--gold:#1d4ed8;--goldS:#ece8ff;--txt:#1e2a5a;--mut:#4a5f9e;--bd:#dcd3fb;--ok:#2dd4bf}
-body header{background:linear-gradient(100deg,#2f6ef6 0%,#7c4dff 72%,#d6457f 100%)}
-body::before{background:#2f6ef6}
-footer{background:linear-gradient(100deg,#2f6ef6,#7c4dff 72%,#d6457f);color:#fff}
-footer strong{color:#fff}
-header .logo{background:#fff;color:#c2500f;border-radius:50%}
-header .au{color:#fff}
-header .pro{background:#fff;color:#c2500f}
-.lang button.on,.b1,.sec .stat:first-child,.cb:hover{background:linear-gradient(100deg,#2f6ef6,#7c4dff);color:#fff;border-color:transparent}
-.sec .stat:first-child :is(b,small){color:#fff}
-.b1{box-shadow:0 8px 20px rgba(124,77,255,.3)}
-.b2{border-color:#7c4dff}.b2:hover{background:#ded6ff}
-.btn,.cb{border-radius:999px}
-.card,.abbox,.stat,.mod,.steps li,details,.mbox{box-shadow:0 10px 28px rgba(124,77,255,.1)}
-.card:hover{border-color:#7c4dff}
-.mod{border-top-color:#7c4dff}.mod.lk{border-color:#dcd3fb;border-top-color:#ec641f}
-.sub,.abmaroc{background:linear-gradient(135deg,#ece8ff,#fff);border-color:#7c4dff}
-.mbox{border-color:#7c4dff}.subnav a:hover{border-color:#7c4dff}
-.totop{border-color:#7c4dff}
-#subscription .sub{background:linear-gradient(135deg,#fff1e8,#fff)!important;border-color:#ec641f!important}
-#subscription .btn,a.btn[href="#subscription"]{background:#c9510f!important;color:#fff!important;border-color:#c9510f!important}
-</style>
-<script>var t=document.querySelector('meta[name=theme-color]');if(t)t.content='#2f6ef6';</script>
 </body>
 </html>
