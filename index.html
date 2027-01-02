@@ -6,17 +6,17 @@
 <meta name="color-scheme" content="dark">
 <title>BH-ERP 360 Pro | Ben hjila</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
-<meta name="description" content="BH-ERP 360 Pro : système de gestion intégré de 22 modules pour entreprises et BTP au Maroc (chantiers, RH, CNSS, douane, flotte, facturation). Essai gratuit 7 jours — Android, Windows, Web.">
+<meta name="description" content="BH-ERP 360 Pro : ERP de haute qualité. Factures, devis, clients, fournisseurs, stock et ressources humaines dans une seule application. Essai gratuit 7 jours.">
 <meta name="theme-color" content="#2f6ef6">
 <meta property="og:type" content="website"><meta property="og:site_name" content="BH-ERP 360 Pro">
-<meta property="og:title" content="BH-ERP 360 Pro | Gestion intégrée 22 modules — Ben hjila">
-<meta property="og:description" content="Chantiers, RH, CNSS, douane, flotte, facturation : une seule plateforme. Essai gratuit 7 jours.">
+<meta property="og:title" content="BH-ERP 360 Pro | ERP de haute qualité — Ben hjila">
+<meta property="og:description" content="Factures, devis, clients, fournisseurs, stock et ressources humaines dans une seule application. Essai gratuit 7 jours.">
 <meta property="og:url" content="https://bh-erp-360.amirbenhjila.workers.dev/">
 <meta property="og:image" content="https://bh-erp-360.amirbenhjila.workers.dev/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="BH-ERP 360 Pro — Ben hjila">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://bh-erp-360.amirbenhjila.workers.dev/og.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BH-ERP 360 Pro", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, Windows, Web", "softwareVersion": "318", "inLanguage": ["fr", "en", "ar"], "author": {"@type": "Person", "name": "Ben hjila"}, "url": "https://bh-erp-360.amirbenhjila.workers.dev", "offers": {"@type": "Offer", "price": "1000", "priceCurrency": "MAD", "description": "Abonnement PRO 1 mois — essai gratuit 7 jours"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BH-ERP 360 Pro", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, Windows, Web", "softwareVersion": "493", "inLanguage": ["fr", "en", "ar"], "author": {"@type": "Person", "name": "Ben hjila"}, "url": "https://bh-erp-360.amirbenhjila.workers.dev", "offers": {"@type": "Offer", "price": "1000", "priceCurrency": "MAD", "description": "Abonnement PRO 1 mois — essai gratuit 7 jours"}}</script>
 
 <style>
 :root{--bg:#091326;--card:#101e3b;--card2:#15264a;--pri:#1d63ff;--pri2:#3b7bff;--gold:#eab308;--goldS:rgba(234,179,8,.14);--txt:#fff;--mut:#94a3b8;--bd:rgba(255,255,255,.1);--ok:#22c55e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
@@ -172,16 +172,24 @@ header .pro{background:#fff;color:#c2500f}
 #subscription .sub{background:linear-gradient(135deg,#fff1e8,#fff)!important;border-color:#ec641f!important}
 #subscription .btn,a.btn[href="#subscription"]{background:#c9510f!important;color:#fff!important;border-color:#c9510f!important}
 </style>
+<style id="header-fix">header .nav{flex-wrap:wrap;row-gap:8px}header .nav-r{margin-inline-start:auto}header .aboutlink{color:#fff!important;border-color:rgba(255,255,255,.7)!important}</style>
+<style id="lang-menu">.langmenu{position:relative}.langmenu .dots{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:transparent;color:#fff;font-size:22px;font-weight:900;line-height:1;cursor:pointer}.langmenu .lang{display:none;position:absolute;top:calc(100% + 6px);inset-inline-end:0;flex-direction:column;background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:200}.langmenu.open .lang{display:flex}.langmenu .lang button{min-width:64px;color:#1e2a5a}.langmenu .lang button.on{color:#fff}</style>
+<style id="subnav-wrap">.subnav{flex-wrap:wrap;overflow:visible;justify-content:center}</style>
+<style id="equal-buttons">.subnav{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.subnav a{grid-column:span 2;display:flex;align-items:center;justify-content:center;height:44px;padding:0 4px!important;box-sizing:border-box;text-align:center}.subnav a:nth-child(4){grid-column:2/span 2}.acts{display:flex!important;flex-direction:column;align-items:stretch;gap:12px}.acts .btn{width:100%;min-height:52px;margin:0;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center}</style>
+<style id="contact-colors">a.btn[href^="tel:"],a.btn[href^="mailto:"]{background:#1d4ed8!important;color:#fff!important;border-color:#1d4ed8!important}a.btn[href*="wa.me"],a[href*="wa.me"].cb{background:#15803d!important;color:#fff!important;border-color:#15803d!important}.ablinks{display:flex!important;flex-direction:column;gap:10px}.ablinks .btn{width:100%;min-height:50px;margin:0;box-sizing:border-box;display:flex;align-items:center;justify-content:center}</style>
+<style id="email-orange">a.btn[href^="mailto:"]{background:#c2500f!important;border-color:#c2500f!important;color:#fff!important}</style>
+<style id="fixed-places">header .nav,.subnav,.ablinks{direction:ltr}.subnav a,header .aboutlink,.ablinks .btn{unicode-bidi:plaintext}</style>
 </head>
 <body>
 <header><div class="nav">
   <div class="brand"><div class="logo">BH</div><div><span class="bn">BH-ERP 360</span><span class="pro">PRO</span><span class="au">Ben hjila</span></div></div>
   <div class="nav-r"><a href="#about" class="aboutlink" data-i="aboutNav">About</a>
+  <div class="langmenu"><button type="button" class="dots" aria-label="Language" aria-expanded="false">⋮</button>
   <div class="lang" role="group" aria-label="Language">
     <button type="button" data-lang="fr" class="on">FR</button>
     <button type="button" data-lang="en">EN</button>
     <button type="button" data-lang="ar">AR</button>
-  </div></div>
+  </div></div></div>
 </div></header>
 <nav class="subnav" aria-label="Sections"><a href="#downloads" data-i="nDl"></a><a href="#mods" data-i="nMod"></a><a href="#pricing" data-i="nPr"></a><a href="#subscription" data-i="nSub"></a><a href="#faq" data-i="nFaq"></a></nav>
 
@@ -205,7 +213,7 @@ header .pro{background:#fff;color:#c2500f}
   <section id="downloads" class="sec">
     <h2 class="st" data-i="dlT"></h2><p class="ss" data-i="dlS"></p>
     <div class="grid">
-      <div class="card"><span class="badge">ANDROID • v318</span><h3 data-i="apkT"></h3><p data-i="apkD"></p>
+      <div class="card"><span class="badge">ANDROID • v493</span><h3 data-i="apkT"></h3><p data-i="apkD"></p>
         <a class="cb" href="https://github.com/amirbenhjila-spec/bh-erp-downloads/releases/latest/download/BH-ERP-360.apk" rel="noopener" data-i="apkB"></a></div>
       <div class="card"><span class="badge">WINDOWS • 64-BIT</span><h3 data-i="exeT"></h3><p data-i="exeD"></p>
         <a class="cb" href="https://github.com/amirbenhjila-spec/bh-erp-downloads/releases/latest/download/BH-ERP-360-Setup.exe" rel="noopener" data-i="exeB"></a></div>
@@ -297,9 +305,9 @@ header .pro{background:#fff;color:#c2500f}
 (function(){
 var EMAIL="bherppro@gmail.com";
 var T={
-fr:{dir:"ltr",badge:"Mise à jour 318 • Android APK • Windows EXE • Web",
-h1:"Système de Gestion Intégré <span>22 Modules</span> pour Entreprises & BTP",
-lead:"Pilotez vos chantiers, ressources humaines, déclarations CNSS, opérations de Douane, flotte logistique et comptabilité depuis une seule plateforme rapide, sécurisée et multilingue.",
+fr:{dir:"ltr",badge:"Mise à jour 493 • Android APK • Windows EXE • Web",
+h1:"ERP <span>de haute qualité</span> pour gérer votre entreprise",
+lead:"Factures, devis, clients, fournisseurs, stock et ressources humaines dans une seule application.",
 b1:"Télécharger APK / EXE",b2:"Présentation & Abonnement",s1:"Modules métiers",s2:"Plateformes",s3:"Langues",s4:"Jours d'essai gratuit",
 dlT:"Téléchargements & Accès Direct",dlS:"Choisissez la version adaptée à votre appareil (essai gratuit de 7 jours inclus).",
 apkT:"Application Android (APK)",apkD:"Installation directe sur smartphones et tablettes Android avec synchronisation Cloud instantanée.",apkB:"Télécharger APK",
@@ -312,7 +320,7 @@ subT:"Présentation & Abonnement PRO",subS:"Activez tous les modules verrouillé
 f1:"Période d'essai gratuite de 7 jours",f2:"Déblocage complet des modules Contrat, CNSS & Douane",f3:"Génération automatique de documents PDF & Factures",f4:"Support technique direct & mises à jour continues",
 copyB:"Copier l'email",copyShort:"Copier l'email",mailB:"Demander un Code d'Activation",close:"Fermer",
 copied:"Email copié : "+EMAIL,copyFail:"Copie impossible : sélectionnez l'email manuellement.",
-apkM:"La dernière version Android APK (mise à jour 318) est disponible sur demande auprès du support technique ou via votre espace client.",
+apkM:"La dernière version Android APK (mise à jour 493) est disponible sur demande auprès du support technique ou via votre espace client.",
 exeM:"L'installateur Windows EXE (64-bit) est prêt pour le déploiement sur poste de travail. Contactez le support pour recevoir le lien direct.",
 faqT:"Questions fréquentes",
 q1:"L'essai gratuit est-il limité ?",a1:"L'essai dure 7 jours. Les modules PRO (Contrat, CNSS, Douane) se débloquent ensuite avec un code de licence.",
@@ -321,9 +329,9 @@ q3:"Quelle version de Windows est requise ?",a3:"Le logiciel bureau est conçu p
 q4:"Comment obtenir de l'aide ?",a4:"Écrivez-nous à "+EMAIL+" : le support répond directement et fournit les mises à jour.",
 prT:"Tarifs PRO",prS:"Plus la durée est longue, plus la remise est importante.",p1:"1 mois",p2:"3 mois",p3:"6 mois",p4:"1 an",p5:"2 ans",perM:"/ mois",
 foot:"© 2026 <strong>BH-ERP 360 Pro</strong> — Développé par <strong>Ben hjila</strong> | Support : "+EMAIL},
-en:{dir:"ltr",badge:"Update 318 • Android APK • Windows EXE • Web",
-h1:"Integrated Management System <span>22 Modules</span> for Enterprises & Construction",
-lead:"Manage construction sites, human resources, CNSS declarations, Douane operations, fleet logistics and accounting from a single fast, secure, multilingual platform.",
+en:{dir:"ltr",badge:"Update 493 • Android APK • Windows EXE • Web",
+h1:"<span>High-quality</span> ERP to run your business",
+lead:"Invoices, quotes, clients, suppliers, stock and human resources in one app.",
 b1:"Download APK / EXE",b2:"Overview & Subscription",s1:"Business modules",s2:"Platforms",s3:"Languages",s4:"Free trial days",
 dlT:"Downloads & Direct Access",dlS:"Choose the version suited to your device (7-day free trial included).",
 apkT:"Android App (APK)",apkD:"Direct installation on Android phones and tablets with instant Cloud synchronization.",apkB:"Download APK",
@@ -336,7 +344,7 @@ subT:"Overview & PRO Subscription",subS:"Unlock all restricted modules with an o
 f1:"7-day free trial period",f2:"Full unlock of Contrat, CNSS & Douane modules",f3:"Automatic generation of PDF documents & invoices",f4:"Direct technical support & continuous updates",
 copyB:"Copy email",copyShort:"Copy email",mailB:"Request Activation Code",close:"Close",
 copied:"Email copied: "+EMAIL,copyFail:"Copy failed: please select the email manually.",
-apkM:"The latest Android APK (Update 318) is available on request from technical support or via your client portal.",
+apkM:"The latest Android APK (Update 493) is available on request from technical support or via your client portal.",
 exeM:"The Windows EXE installer (64-bit) is ready for workstation deployment. Contact support to get the direct link.",
 faqT:"Frequently asked questions",
 q1:"Is the free trial limited?",a1:"The trial lasts 7 days. PRO modules (Contrat, CNSS, Douane) are then unlocked with a license code.",
@@ -345,9 +353,9 @@ q3:"Which Windows version is required?",a3:"The desktop software is built for 64
 q4:"How do I get help?",a4:"Write to "+EMAIL+": support replies directly and provides updates.",
 prT:"PRO Pricing",prS:"The longer the plan, the bigger the discount.",p1:"1 month",p2:"3 months",p3:"6 months",p4:"1 year",p5:"2 years",perM:"/ month",
 foot:"© 2026 <strong>BH-ERP 360 Pro</strong> — Developed by <strong>Ben hjila</strong> | Support: "+EMAIL},
-ar:{dir:"rtl",badge:"تحديث 318 • Android APK • Windows EXE • ويب",
-h1:"نظام إدارة متكامل من <span>22 وحدة</span> للمقاولات والشركات",
-lead:"أدِر الأوراش والموارد البشرية وتصريحات الضمان الاجتماعي (CNSS) وعمليات الجمارك والأسطول اللوجستي والمحاسبة من منصة واحدة سريعة وآمنة ومتعددة اللغات.",
+ar:{dir:"rtl",badge:"تحديث 493 • Android APK • Windows EXE • ويب",
+h1:"نظام ERP <span>عالي الجودة</span> لإدارة مؤسستك",
+lead:"الفواتير، عروض الأسعار، الزبائن، الموردون، المخزون والموارد البشرية في تطبيق واحد.",
 b1:"تحميل APK / EXE",b2:"التعريف والاشتراك",s1:"وحدة مهنية",s2:"منصات",s3:"لغات",s4:"أيام تجربة مجانية",
 dlT:"التحميلات والوصول المباشر",dlS:"اختر النسخة المناسبة لجهازك (تشمل تجربة مجانية لمدة 7 أيام).",
 apkT:"تطبيق أندرويد (APK)",apkD:"تثبيت مباشر على هواتف وأجهزة أندرويد اللوحية مع مزامنة سحابية فورية.",apkB:"تحميل APK",
@@ -360,7 +368,7 @@ subT:"التعريف والاشتراك PRO",subS:"فعّل جميع الوحد�
 f1:"فترة تجربة مجانية لمدة 7 أيام",f2:"فتح كامل لوحدات العقود والضمان الاجتماعي والجمارك",f3:"إنشاء تلقائي لمستندات PDF والفواتير",f4:"دعم تقني مباشر وتحديثات مستمرة",
 copyB:"نسخ البريد",copyShort:"نسخ البريد",mailB:"طلب رمز التفعيل",close:"إغلاق",
 copied:"تم نسخ البريد: "+EMAIL,copyFail:"تعذر النسخ: حدّد البريد يدوياً.",
-apkM:"آخر نسخة أندرويد APK (تحديث 318) متوفرة عند الطلب من الدعم التقني أو عبر فضاء الزبون.",
+apkM:"آخر نسخة أندرويد APK (تحديث 493) متوفرة عند الطلب من الدعم التقني أو عبر فضاء الزبون.",
 exeM:"مثبّت Windows EXE (64-bit) جاهز للنشر على الحاسوب. تواصل مع الدعم للحصول على الرابط المباشر.",
 faqT:"أسئلة شائعة",
 q1:"هل التجربة المجانية محدودة؟",a1:"مدة التجربة 7 أيام، وبعدها تُفتح وحدات PRO (العقود، CNSS، الجمارك) برمز ترخيص.",
@@ -393,39 +401,39 @@ var MODS=[
 ["Déchets", "Waste", "النفايات", 0],
 ["Dossiers", "Folders", "الملفات", 0],
 ["Journaux", "Journals", "السجلات", 0]];
-Object.assign(T.fr,{nDl:"Télécharger",nMod:"Modules",nPr:"Tarifs",nSub:"Activation",nFaq:"FAQ",allVer:"Toutes les versions (GitHub)",waMsg:"Bonjour, je souhaite des informations sur BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | Gestion intégrée 22 modules — Ben hjila",metaD:"BH-ERP 360 Pro : système de gestion intégré de 22 modules pour entreprises et BTP au Maroc (chantiers, RH, CNSS, douane, flotte, facturation). Essai gratuit 7 jours — Android, Windows, Web.",aboutNav:"À propos",abT:"À propos de l’application",abS:"Toutes les informations de l’application BH-ERP 360 Pro.",
-abDesc:"Système de Gestion Intégré (22 Modules) — Entreprise, RH, Douane, Logistique & Finance",abUpd:"Mise à jour 318",
+Object.assign(T.fr,{nDl:"Télécharger",nMod:"Modules",nPr:"Tarifs",nSub:"Activation",nFaq:"FAQ",allVer:"Toutes les versions (GitHub)",waMsg:"Bonjour, je souhaite des informations sur BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | Gestion intégrée 22 modules — Ben hjila",metaD:"BH-ERP 360 Pro : ERP de haute qualité. Factures, devis, clients, fournisseurs, stock et ressources humaines.",aboutNav:"À propos",abT:"À propos de l’application",abS:"Toutes les informations de l’application BH-ERP 360 Pro.",
+abDesc:"Système de Gestion Intégré (22 Modules) — Entreprise, RH, Douane, Logistique & Finance",abUpd:"Mise à jour 493",
 abMa:"Les modules Contrat, CNSS et Douane sont spécifiques à la législation du Royaume du Maroc.",
-g1T:"🏗️ Parc, engins et chantiers",g1a:"Flotte & engins, compteurs, maintenance et alertes",g1b:"Carburant, citerne d’eau, béton, terrassement et déchets",g1c:"Location de matériel et Location Maisons (logements des ouvriers)",g1d:"Projets et chantiers, caisse de chantier",
+g1T:"🏗️ Parc, engins et projets",g1a:"Flotte & engins, compteurs, maintenance et alertes",g1b:"Carburant, citerne d’eau, béton, terrassement et déchets",g1c:"Location de matériel et Location Maisons (logements des ouvriers)",g1d:"Projets, caisse de projet",
 g2T:"👷 Ressources humaines et paie",g2a:"Fiches salariés, pointage, avances et paie mensuelle ou horaire",g2b:"Contrats de travail, CNSS / AMO, attestations, congés et solde de tout compte",g2c:"Documents générés automatiquement en français et en arabe",
 g3T:"🧾 Bons, factures et stock",g3a:"Bons de livraison, entrées / sorties, devis et factures",g3b:"Inventaire, EPI, scan code-barres / QR et rappels d’expiration",g3c:"Douane (DUM) et journaux détaillés par module",
 g4T:"☁️ Données, synchronisation et sécurité",g4a:"Synchronisation cloud et sauvegarde locale",g4b:"Fonctionne hors ligne, sur le web et sur Android",g4c:"Contrôles propriétaire / administrateurs avec permissions par module",g4d:"Rapports PDF automatiques et exports Excel",
 secT:"🛡️ Protection de vos données",secLead:"La sécurité des informations des abonnés et de leurs fichiers est notre priorité n° 1. Nous mettons tout en œuvre, avec le maximum d’efforts, pour les protéger.",
 se1:"Vérification du compte par un code envoyé par e-mail.",se2:"Données cloud isolées par compte : chaque abonné accède uniquement à ses propres informations.",se3:"Codes d’activation et gestion Pro réservés au propriétaire, contrôlés côté serveur.",se4:"Contrôle et nettoyage des fichiers importés et des sauvegardes.",se5:"Protections contre l’injection de code dans les pages et les exports.",
 seTip:"💡 Conseil : faites une sauvegarde JSON régulière et ne partagez jamais votre code d’activation.",
-supT:"🛟 Support officiel et contact",supM:"E-mail officiel",supP:"Téléphone / WhatsApp",supW1:"✉️ Écrire",supW2:"📞 Appeler",supN:"Ces coordonnées n’apparaissent jamais sur les contrats de travail ni sur les documents CNSS."});
-Object.assign(T.en,{nDl:"Download",nMod:"Modules",nPr:"Pricing",nSub:"Activation",nFaq:"FAQ",allVer:"All versions (GitHub)",waMsg:"Hello, I would like information about BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | Integrated 22-module management — Ben hjila",metaD:"BH-ERP 360 Pro: integrated 22-module management system for businesses and construction in Morocco (worksites, HR, CNSS, customs, fleet, invoicing). 7-day free trial — Android, Windows, Web.",aboutNav:"About",abT:"About the application",abS:"All the information about the BH-ERP 360 Pro application.",
-abDesc:"Global Enterprise Management System (22 Modules) — Business, HR, Customs, Logistics & Finance",abUpd:"Update 318",
+supT:"🛟 Support officiel et contact",supM:"E-mail officiel",supP:"Téléphone / WhatsApp",supW1:"✉️ Email",supW2:"📞 Appeler",supN:"Ces coordonnées n’apparaissent jamais sur les contrats de travail ni sur les documents CNSS."});
+Object.assign(T.en,{nDl:"Download",nMod:"Modules",nPr:"Pricing",nSub:"Activation",nFaq:"FAQ",allVer:"All versions (GitHub)",waMsg:"Hello, I would like information about BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | Integrated 22-module management — Ben hjila",metaD:"BH-ERP 360 Pro: high-quality ERP. Invoices, quotes, clients, suppliers, stock and HR.",aboutNav:"About",abT:"About the application",abS:"All the information about the BH-ERP 360 Pro application.",
+abDesc:"Global Enterprise Management System (22 Modules) — Business, HR, Customs, Logistics & Finance",abUpd:"Update 493",
 abMa:"The Contrat, CNSS and Douane modules are specific to Moroccan law (Kingdom of Morocco).",
-g1T:"🏗️ Fleet, equipment and worksites",g1a:"Fleet & equipment, meters, maintenance and alerts",g1b:"Fuel, water tank, concrete, earthworks and waste",g1c:"Equipment rental and House rental (workers’ housing)",g1d:"Projects and worksites, site cash box",
+g1T:"🏗️ Fleet, equipment and projects",g1a:"Fleet & equipment, meters, maintenance and alerts",g1b:"Fuel, water tank, concrete, earthworks and waste",g1c:"Equipment rental and House rental (workers’ housing)",g1d:"Projects, project cash box",
 g2T:"👷 Human resources and payroll",g2a:"Employee files, attendance, advances, monthly or hourly payroll",g2b:"Contrat de travail, CNSS / AMO, certificates, leave and final settlement",g2c:"Documents generated automatically in French and Arabic",
 g3T:"🧾 Vouchers, invoices and inventory",g3a:"Delivery notes, stock in / out, quotes and invoices",g3b:"Inventory, PPE, barcode / QR scanning and expiry reminders",g3c:"Douane (DUM) and detailed journals per module",
 g4T:"☁️ Data, sync and security",g4a:"Cloud sync and local backup",g4b:"Works offline, on the web and on Android",g4c:"Owner / administrator controls with per-module permissions",g4d:"Automatic PDF reports and Excel exports",
 secT:"🛡️ Your data protection",secLead:"The security of subscribers’ information and files is our number one priority. We make every effort, to the maximum, to protect them.",
 se1:"Account verification with a code sent by e-mail.",se2:"Cloud data isolated per account: each subscriber can only access their own information.",se3:"Activation codes and Pro management reserved for the owner, enforced on the server.",se4:"Checks and cleaning of imported files and backups.",se5:"Protections against code injection in pages and exports.",
 seTip:"💡 Tip: make a regular JSON backup and never share your activation code.",
-supT:"🛟 Official support and contact",supM:"Official e-mail",supP:"Phone / WhatsApp",supW1:"✉️ E-mail",supW2:"📞 Call",supN:"These details never appear on employment contracts or CNSS documents."});
+supT:"🛟 Official support and contact",supM:"Official e-mail",supP:"Phone / WhatsApp",supW1:"✉️ Email",supW2:"📞 Call",supN:"These details never appear on employment contracts or CNSS documents."});
 Object.assign(T.ar,{nDl:"التحميل",nMod:"الوحدات",nPr:"الأسعار",nSub:"التفعيل",nFaq:"أسئلة شائعة",allVer:"كل الإصدارات (GitHub)",waMsg:"السلام عليكم، أرغب في معلومات حول BH-ERP 360 Pro.",metaT:"BH-ERP 360 Pro | نظام إدارة متكامل من 22 وحدة — Ben hjila",metaD:"BH-ERP 360 Pro: نظام إدارة متكامل من 22 وحدة للمقاولات والشركات في المغرب (الأوراش، الموارد البشرية، CNSS، الجمارك، الأسطول، الفواتير). تجربة مجانية 7 أيام — أندرويد وويندوز وويب.",aboutNav:"حول",abT:"حول التطبيق",abS:"جميع المعلومات حول تطبيق BH-ERP 360 Pro.",
-abDesc:"نظام إدارة المؤسسات المتكامل (22 موديولاً) — الشركات، الموارد البشرية، الجمارك، اللوجستيك والمالية",abUpd:"تحديث 318",
+abDesc:"نظام إدارة المؤسسات المتكامل (22 موديولاً) — الشركات، الموارد البشرية، الجمارك، اللوجستيك والمالية",abUpd:"تحديث 493",
 abMa:"وحدات العقود وCNSS والجمارك خاصة بالقوانين المغربية (المملكة المغربية).",
-g1T:"🏗️ الأسطول والآليات والأوراش",g1a:"الأسطول والآليات والعدّادات والصيانة والتنبيهات",g1b:"الوقود وخزان الماء والخرسانة والأشغال الترابية والنفايات",g1c:"كراء المعدات وكراء المساكن (سكن العمال)",g1d:"المشاريع والأوراش وصندوق الورش",
+g1T:"🏗️ الأسطول والآليات والمشاريع",g1a:"الأسطول والآليات والعدّادات والصيانة والتنبيهات",g1b:"الوقود وخزان الماء والخرسانة والأشغال الترابية والنفايات",g1c:"كراء المعدات وكراء المساكن (سكن العمال)",g1d:"المشاريع وصندوق المشروع",
 g2T:"👷 الموارد البشرية والأجور",g2a:"بطاقات الأجراء والحضور والتسبيقات والأجور الشهرية أو بالساعة",g2b:"عقود الشغل وCNSS / AMO والشهادات والعطل وتصفية الحساب",g2c:"وثائق تُنشأ تلقائياً بالفرنسية والعربية",
 g3T:"🧾 الوصولات والفواتير والمخزون",g3a:"وصولات التسليم والدخول / الخروج وعروض الأسعار والفواتير",g3b:"الجرد ومعدات الوقاية ومسح الباركود / QR وتذكيرات انتهاء الصلاحية",g3c:"الجمارك (DUM) ويوميات مفصّلة لكل وحدة",
 g4T:"☁️ البيانات والمزامنة والأمان",g4a:"المزامنة السحابية والنسخ الاحتياطي المحلي",g4b:"يعمل بدون اتصال وعلى الويب وعلى أندرويد",g4c:"تحكم المالك / المسؤولين مع صلاحيات لكل وحدة",g4d:"تقارير PDF تلقائية وتصدير Excel",
 secT:"🛡️ حماية بياناتك",secLead:"حماية معلومات المشتركين وملفاتهم هي أولويتنا الأولى. نبذل أقصى جهد ممكن لحمايتها.",
 se1:"التحقق من الحساب برمز يُرسل إلى البريد الإلكتروني.",se2:"بيانات السحابة معزولة لكل حساب: كل مشترك يصل إلى معلوماته فقط.",se3:"رموز التفعيل وإدارة Pro خاصة بالمالك ومراقَبة من الخادم.",se4:"فحص وتنظيف الملفات المستوردة والنسخ الاحتياطية.",se5:"حماية من حقن الأكواد في الصفحات والتصديرات.",
 seTip:"💡 نصيحة: أنشئ نسخة JSON احتياطية بانتظام ولا تشارك رمز التفعيل مع أحد.",
-supT:"🛟 الدعم الرسمي والتواصل",supM:"البريد الإلكتروني الرسمي",supP:"الهاتف / واتساب",supW1:"✉️ راسلنا",supW2:"📞 اتصل",supN:"هذه البيانات لا تظهر أبداً على عقود الشغل ولا على وثائق CNSS."});
+supT:"🛟 الدعم الرسمي والتواصل",supM:"البريد الإلكتروني الرسمي",supP:"الهاتف / واتساب",supW1:"✉️ Email",supW2:"📞 اتصل",supN:"هذه البيانات لا تظهر أبداً على عقود الشغل ولا على وثائق CNSS."});
 var LI={fr:0,en:1,ar:2},cur="fr";
 
 function $(s){return document.querySelector(s)}
@@ -488,9 +496,9 @@ render(saved);
 </script>
 <script>
 (function(){
-var N={fr:["Nouveautés — Mise à jour 318","RH Pro : pointage et documents rapides du salarié","Stock libre et Bon de livraison libre","Bon de retour client et fournisseur","Location matériel : suivi, actions et journal","Tickets Pelle et Camions, 4 ou 6 par page","Pointage : cartes par ouvrier en PDF","Saisie assistée par Gemini ou Groq"],
-en:["What’s new — Update 318","RH Pro: attendance and quick employee documents","Stock libre and free delivery note","Customer and supplier return notes","Equipment rental: tracking, actions and journal","Excavator and truck tickets, 4 or 6 per page","Attendance: PDF card per worker","Assisted entry with Gemini or Groq"],
-ar:["الجديد — التحديث 318","RH Pro: الحضور والوثائق السريعة للأجير","المخزون الحر ووصل التسليم الحر","سند الإرجاع للزبون والمورد","كراء المعدات: التتبع والإجراءات والسجل","تذاكر الجرافة والشاحنات، 4 أو 6 في الصفحة","الحضور: بطاقة PDF لكل عامل","إدخال بمساعدة Gemini أو Groq"]};
+var N={fr:["Nouveautés — Mise à jour 493","Nouvelle présentation : ERP de haute qualité"],
+en:["What’s new — Update 493","New presentation: high-quality ERP"],
+ar:["الجديد — التحديث 493","تقديم جديد: نظام ERP عالي الجودة"]};
 var at=document.getElementById("downloads");if(!at)return;
 var s=document.createElement("section");s.className="sec";s.id="news";
 s.innerHTML='<h2 class="st"></h2><div class="abbox"><ul class="ablist"></ul></div>';
@@ -499,5 +507,10 @@ function r(){var d=N[document.documentElement.lang]||N.fr;s.querySelector("h2").
 new MutationObserver(r).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});r();
 })();
 </script>
+<script>(function(){var m=document.querySelector('.langmenu'),d=m.querySelector('.dots');function set(o){m.classList.toggle('open',o);d.setAttribute('aria-expanded',o)}d.addEventListener('click',function(e){e.stopPropagation();set(!m.classList.contains('open'))});document.addEventListener('click',function(){set(false)})})();</script>
+<script>(function(){var t=document.getElementById('toTop');if(!t)return;var timer=null;
+t.addEventListener('click',function(e){e.stopImmediatePropagation();e.preventDefault();
+if(timer){clearTimeout(timer);timer=null;t.style.display='none';return}
+timer=setTimeout(function(){timer=null;window.scrollTo({top:0,behavior:'smooth'})},350)},true)})();</script>
 </body>
 </html>
